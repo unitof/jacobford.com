@@ -7,7 +7,7 @@
 <html>
 <head>
 <?php htmlhead($pageClass, $title); ?>
-	<meta name="Description" content="Designer of Things.">
+	<meta name="Description" content="Not the football player">
 	<link rel="me" href="https://merveilles.town/@unitof">
 	<link rel="me" href="https://thelife.boats/@unitof">
 </head>
