@@ -1,0 +1,32 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^jacobford.unitofcreativity.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www.jacobford.unitofcreativity.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^/?$ "http\:\/\/jacobford\.com" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^jacobford\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.jacobford\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^soudyshirts\/?(.*)$ "http\:\/\/soudyshirt\.jacobford\.com\/$1" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^jacobford\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.jacobford\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^soudyshirt$ "http\:\/\/soudyshirt\.jacobford\.com\/" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^jacobford\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.jacobford\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^soudyshirt\/$ "http\:\/\/soudyshirt\.jacobford\.com\/" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^jacobford\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.jacobford\.com$
+RewriteCond %{REQUEST_URI} !^/[0-9]+\..+\.cpaneldcv$
+RewriteCond %{REQUEST_URI} !^/\.well-known/pki-validation/[A-F0-9]{32}\.txt(?:\ Comodo\ DCV)?$
+RewriteRule ^deathstrip$ "https\:\/\/www\.etsy\.com\/listing\/217208492\/death\-strip\-a\-map\-of\-time\-berlin" [R=302,L]
+
