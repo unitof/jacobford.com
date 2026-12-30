@@ -1,0 +1,87 @@
+{
+  "headline": "Design & engineering",
+  "summary": "Independent designer and developer in New York City, working across publishing, civic technology, cultural institutions, and the material world.",
+  "sections": [
+    {
+      "heading": "Experience & selected projects",
+      "entries": [
+        {
+          "title": "// no comment LLC",
+          "role": "Independent design & engineering",
+          "date": "2021–present",
+          "description": "Design and develop websites, publications, and tools for independent media, nonprofits, and cultural organizations. Web development for Sludge; technical maintenance for The Kashmir Walla; restoration and maintenance of Participatory Politics Foundation’s WordPress site."
+        },
+        {
+          "title": "Weave: The Social Trust Map",
+          "role": "Programmer · The Aspen Institute",
+          "date": "2024–25",
+          "description": "Interactive map of social trust across more than 250,000 US neighborhoods. 2025 Anthem Awards: Gold, Best Use of Data; Bronze, Local Community Engagement; Community Voice."
+        },
+        {
+          "title": "Flaming Hydra & BRIET",
+          "role": "Design & code · with Matthew McVickar",
+          "date": "2024–26",
+          "description": "Co-designed and developed a writer-owned daily publication; developed open-source software for libraries to acquire and own ebooks through BRIET."
+        },
+        {
+          "title": "M&Co.",
+          "role": "Digital design & engineering",
+          "date": "",
+          "description": "Designed and engineered the website’s animated clock for the return of M&Co.’s watches; site by Alex Kalman."
+        },
+        {
+          "title": "The Awl",
+          "role": "Cover designer",
+          "date": "2024",
+          "description": "Cover design for the anthology of the independent web publication."
+        },
+        {
+          "title": "IB5k",
+          "role": "Designer; Chief Technology Officer",
+          "date": "2016–21",
+          "description": "Designed and engineered civic and educational technology: Planned Parenthood’s internationalized curriculum, public feedback interfaces, a redlining exhibition kiosk, and durable systems for handoff."
+        },
+        {
+          "title": "The City Reliquary",
+          "role": "Outreach & programming; board member emeritus",
+          "date": "2018–",
+          "description": "Curator of BIRD SHOW (2022) and the COVID Material Culture Museum (2025–26); public programming and exhibition design."
+        },
+        {
+          "title": "Einstein’s War",
+          "role": "Illustrator · Matthew Stanley / Penguin Random House",
+          "date": "2019",
+          "description": "Diagrams explaining the concepts of relativity for a general readership."
+        },
+        {
+          "title": "Mmuseumm; Urban Democracy Lab",
+          "role": "Material production; graphic design",
+          "date": "",
+          "description": "Exhibition research, book design, facsimile production, and printed publicity for cultural and civic programs."
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "entries": [
+        {
+          "title": "New York University · Gallatin",
+          "role": "B.A., Ethics of Design",
+          "date": "2016",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "heading": "Tools & languages",
+      "entries": [
+        {
+          "title": "",
+          "role": "",
+          "date": "",
+          "description": "HTML, CSS, JavaScript, Node.js, PHP, WordPress, SVG, Git, Clojure, Figma, Adobe Illustrator, InDesign, Affinity Publisher, Glyphs."
+        }
+      ]
+    }
+  ]
+}

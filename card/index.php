@@ -25,7 +25,8 @@
 		</div>
 	</section>
 	<section class="action-pane">
-		<a class="action" href="jacobford_resume.pdf">Download resume</a>
+		<a class="action" href="/resume/">View résumé</a>
+		<a class="action" href="jacobford_resume.pdf">Download PDF</a>
 	</section>
 <?php htmlfooter($pageClass) ?>
 </div>

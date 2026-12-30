@@ -1,0 +1,44 @@
+.recent-work, .resume-sheet {
+  width: min(100% - 48px, 1000px);
+  margin: 0 auto;
+  color: #454545;
+}
+.work-intro { border-top: 1px solid #aaa; padding: 2rem 0 1.8rem; }
+.work-kicker, .work-meta, .work-credit, .resume-nav, .resume-role, .resume-contact {
+  font-family: Raleway, sans-serif; font-size: .68rem; line-height: 1.5;
+}
+.work-kicker, .archive-heading, .resume-section > h2 { text-transform: uppercase; letter-spacing: .1em; }
+.work-intro h2, .resume-heading h1 { font-size: clamp(2.15rem, 6vw, 3.65rem); font-weight: normal; letter-spacing: -.035em; text-transform: none; margin: .1em 0; line-height: 1; }
+.work-intro p:not(.work-kicker) { font-size: 1.2rem; margin: .45em 0 0.85em; }
+.resume-link, .resume-nav a { text-decoration: underline; text-underline-offset: .2em; color: #454545; }
+.work-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 2rem; }
+.work-entry { border-top: 1px solid #aaa; padding: 1rem 0 1.5rem; }
+.work-meta, .resume-role, .resume-nav { display: flex; justify-content: space-between; gap: 1rem; }
+.work-meta { text-transform: uppercase; letter-spacing: .07em; }
+.work-entry h3 { font-size: clamp(1.4rem,3vw,2rem); line-height: 1.04; font-weight: normal; margin: .4em 0; letter-spacing: -.02em; }
+.work-entry h3 a, .work-entry h3 a:visited { color: inherit; }
+.work-entry a:hover, .resume-sheet a:hover { color: #d81029; }
+.work-entry p { margin: .4em 0; line-height: 1.35; }
+.work-credit a { text-decoration: underline; text-underline-offset: .2em; }
+.archive-heading { font-family: Raleway, sans-serif; font-size: .78rem; border-top: 1px solid #aaa; margin: .75rem 0 1.25rem; padding-top: 1rem; }
+.resume-sheet { max-width: 780px; margin: 2rem auto; }
+.resume-heading { margin: 2rem 0; }
+.resume-subtitle { font-size: 1.4rem; margin: .35rem 0; }
+.resume-summary { max-width: 620px; line-height: 1.35; }
+.resume-section { border-top: 1px solid #aaa; padding: .9rem 0 0; }
+.resume-section > h2 { font-family: Raleway,sans-serif; font-size: .8rem; text-align: left; margin: 0 0 1rem; }
+.resume-entry { margin-bottom: 1.2rem; }
+.resume-entry h3 { margin: 0; font-size: 1.2rem; font-weight: normal; line-height: 1.15; }
+.resume-entry p { margin: .4em 0; line-height: 1.35; }
+.resume-role { color: #666; font-size: .75rem; }
+.resume-role span:last-child { white-space: nowrap; }
+@media(max-width: 600px) {
+ .recent-work,.resume-sheet { width: calc(100% - 36px); }
+ .work-list { grid-template-columns: 1fr; }
+}
+@media print {
+ body { background: white; }
+ .resume-nav { display: none; }
+ .resume-sheet { width: 100%; margin: 0; }
+ .resume-entry { break-inside: avoid; }
+}

@@ -38,6 +38,10 @@ function resolvepage(string $siteRoot, string $requestPath): ?string {
 		return $siteRoot . '/card/index.php';
 	}
 
+	if ($normalizedPath === '/resume' || $normalizedPath === '/resume/index.php') {
+		return $siteRoot . '/resume/index.php';
+	}
+
 	if (preg_match('#^/projects/([^/]+)(?:/index\.php)?$#', $normalizedPath, $matches) === 1) {
 		$slug = $matches[1];
 		$page = $siteRoot . '/projects/' . $slug . '/index.php';
